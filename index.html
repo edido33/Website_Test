@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Webpage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+      }
+    </script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-200 font-sans">
+    <div class="container mx-auto flex flex-col md:flex-row">
+        <aside class="md:w-1/4 md:h-screen md:sticky top-0 p-8 flex flex-col items-center md:items-start">
+            <button id="theme-toggle" type="button" class="absolute top-4 right-4 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5">
+                <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+            </button>
+            <div class="profile text-center md:text-left">
+                <img src="https://www.enginbaglayici.com/_next/image?url=%2Fimages%2Fpp.jpg&w=256&q=75" alt="Engin Bağlayici" class="profile-picture rounded-full w-32 h-32 mx-auto md:mx-0">
+                <h2 class="text-2xl font-bold mt-4">Engin Bağlayici</h2>
+                <p class="text-gray-500 dark:text-gray-400">Software Engineer</p>
+                <p class="text-gray-500 dark:text-gray-400">Eindhoven, Netherlands</p>
+            </div>
+            <nav class="mt-8">
+                <ul class="space-y-2">
+                    <li><a href="#" class="block hover:text-blue-500">Home</a></li>
+                    <li><a href="#" class="block hover:text-blue-500">About me</a></li>
+                    <li><a href="#" class="block hover:text-blue-500">Milestones</a></li>
+                    <li><a href="#" class="block hover:text-blue-500">Notebook</a></li>
+                    <li><a href="#" class="block hover:text-blue-500">Thoughts</a></li>
+                    <li><a href="#" class="block hover:text-blue-500">Projects</a></li>
+                    <li><a href="#" class="block hover:text-blue-500">Publications</a></li>
+                    <li><a href="#" class="block hover:text-blue-500">Hobbies</a></li>
+                </ul>
+            </nav>
+            <div class="social mt-8">
+                <h3 class="font-bold">Follow</h3>
+                <ul class="flex space-x-4 mt-2">
+                    <li><a href="https://twitter.com/enginbaglayici" class="hover:text-blue-500">X</a></li>
+                    <li><a href="https://linkedin.com/in/enginbaglayici" class="hover:text-blue-500">LinkedIn</a></li>
+                    <li><a href="https://github.com/enginbaglayici" class="hover:text-blue-500">GitHub</a></li>
+                    <li><a href="https://instagram.com/enginbaglayici" class="hover:text-blue-500">Instagram</a></li>
+                    <li><a href="https://open.spotify.com/user/11132079327?si=0250845ea3e54a0b" class="hover:text-blue-500">Spotify</a></li>
+                </ul>
+            </div>
+        </aside>
+        <main class="md:w-3/4 p-8">
+            <section class="mb-16">
+                <h1 class="text-5xl font-bold">Hello world! It's Engin</h1>
+                <p class="mt-4 text-lg">Born in Istanbul in 1994, I pursued my passion for engineering through a Bachelor's in Mechatronics, eventually shifting towards robotics and software with a Master's in Computer Engineering. My professional journey started in industrial robotics and expanded into autonomous driving technologies at AVL, where I contributed to significant research projects and publications. In 2022, I took a huge step in my life and moved to the Netherlands. I worked for a year at Lightyear, a pioneering solar electric vehicle startup. There, we worked towards clean and autonomous mobility for everyone. After that, I joined ASML, a global leader in computational lithography, and relatively obscure dutch company. Currently based in Eindhoven, I work in ASML's Metrology department, continuously learning and growing while passionately creating meaningful products with inspiring people. I am pro-AI, and I believe that AI will change the world for the better. I would like to be part of this change by engineering AI for the future. Music is my passion. I practice drumming and also dancing.</p>
+                <a href="#" class="inline-block mt-4 text-blue-500 hover:underline">See my projects →</a>
+            </section>
+            <section>
+                <h2 class="text-3xl font-bold">Notebook</h2>
+                <p class="mt-4">No posts yet</p>
+                <p class="mt-2 text-gray-500 dark:text-gray-400">Check back soon for new content!</p>
+            </section>
+        </main>
+    </div>
+    <footer class="text-center p-8 text-gray-500 dark:text-gray-400">
+        <p>This is a personal blog website built with Next.js, Tailwind CSS, and other modern technologies. It's inspired by <a href="https://onur.dev/" class="hover:underline">onur.dev</a>.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
